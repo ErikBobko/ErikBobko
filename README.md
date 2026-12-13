@@ -50,7 +50,7 @@ semantic search and real-time voice communication.
 - Real-time voice communication using WebRTC
 - Layered backend architecture
 
-- [View repository](https://github.com/ErikBobko/ai_assistant)
+[View repository](https://github.com/ErikBobko/ai_assistant)
 
 ## Currently Learning
 
