@@ -35,6 +35,7 @@ integration and AI-powered movie recommendations.
 - Automated testing
 
 [View repository](https://github.com/ErikBobko/movie_project_fast_api)
+[Live demo](https://movie-analytics-valasek.streamlit.app/)
 
 ### ORION - Personal AI Assistant
 
@@ -47,6 +48,8 @@ semantic search and real-time voice communication.
 - OpenAI API integration
 - Real-time voice communication using WebRTC
 - Layered backend architecture
+
+- [View repository](https://github.com/ErikBobko/ai_assistant)
 
 ## Currently Learning
 
