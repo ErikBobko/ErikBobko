@@ -35,6 +35,7 @@ integration and AI-powered movie recommendations.
 - Automated testing
 
 [View repository](https://github.com/ErikBobko/movie_project_fast_api)
+
 [Live demo](https://movie-analytics-valasek.streamlit.app/)
 
 ### ORION - Personal AI Assistant
